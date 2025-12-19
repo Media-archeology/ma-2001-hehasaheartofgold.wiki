@@ -13,3 +13,5 @@
 <img alt="박우성의대모험-0008" src="https://github.com/user-attachments/assets/07f8e84a-3730-483d-b39e-ee084476d04d" />
 
 <img alt="박우성의대모험-0009" src="https://github.com/user-attachments/assets/fe4636d7-7cfa-4ed3-8ad1-52d8b6c7447d" />
+
+[play video](https://youtu.be/qFIXHqEC46I?si=5C0Vzu0flQPzOEK3)
